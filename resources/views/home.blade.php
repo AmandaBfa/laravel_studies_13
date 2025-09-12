@@ -10,12 +10,13 @@
 
 <body>
 
-    <p>Welcome</p>
-    @livewire('counter')
-    @livewire('counter')
-    @livewire('counter')
+    <h3>Pagina de Laravel</h3>
 
-    {{-- <livewire:counter /> --}}
+    <livewire:counter />
+
+    {{-- OU --}}
+
+    @livewire('counter')
 
 </body>
 
